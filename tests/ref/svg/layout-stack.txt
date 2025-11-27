@@ -1,0 +1,7 @@
+8d607a777add9653276c39f013c0a936 issue-1240-stack-h-fr
+31a795d1e2d6c8edaca274279d16a60c issue-1240-stack-v-fr
+43dbdc61e51d77fe6444b5ed5d676f6c stack-basic
+9a830b502bbd2e465b6f2b5273ac5a6e stack-fr
+c5d1ba13ea3b022d5ac5cd824167bedb stack-overflow
+0d34515615edff30c52c7e7b650d3525 stack-rtl-align-and-fr
+ee7319ee4fc09e986711261e732c4ba6 stack-spacing

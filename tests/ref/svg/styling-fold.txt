@@ -1,0 +1,3 @@
+a979033555196041858cdfd35f44a1ca fold-vec-order-meta
+42129a2564c06ccdcc31e72897ed25ef fold-vec-order-text-decos
+e95d3ac3c111050c1d8eb93200703e63 fold-vec-order-text-features

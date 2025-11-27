@@ -1,0 +1,14 @@
+cc7c966339303fd1ecfca4b145e20cc2 bidi-consecutive-embedded-ltr-runs
+2be1fb14a04a090a9cf7d663ff25e0b4 bidi-consecutive-embedded-rtl-runs
+8cd4fd07180864eb02a8f787ffb7ec4e bidi-en-he-top-level
+eb3bd048b1868e518ffb42f1669fa342 bidi-explicit-dir
+e468366605fc5a33ac4e7e058141aaac bidi-manual-linebreak
+fd1409c44e25f639ef1b09fe502657d9 bidi-nesting
+de24df1998cd490ba7e612fb4808d12e bidi-obj
+272996ae327d4026fd01fdbad1a16846 bidi-raw
+cc20f0be3ad6fc6d79325e75de53620b bidi-spacing
+5d7ce8a94739d93acf9878b77a375947 bidi-whitespace-reset
+35afc763114fd9c5afd99681adbbe2cb issue-1373-bidi-tofus
+f7506becd8268a83402a31439e725834 issue-5276-shaping-consecutive-ltr-with-lang
+7986c71231eba2e23d22c518e8619d02 issue-5490-bidi-invalid-range
+d36281d4b308299b16caf2312fedd320 issue-5490-bidi-invalid-range-2

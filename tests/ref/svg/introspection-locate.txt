@@ -1,0 +1,11 @@
+7a7546a17ebd90d9b3fda55f0663cfe1 issue-1833-locate-place
+fcb661828d3c92c85b3c41f484979c2e issue-1886-locate-after-metadata
+0aa6c8d35adc748ad71bd3c0f4357b0f issue-4029-locate-after-pagebreak
+854c27caa6fc95ac5fd74c975dbdb5f6 issue-4029-locate-after-par-and-pagebreak
+31a7ace0934a4e4069f1c2e64800d917 issue-4029-locate-after-spacing
+6cc10dfd210ae3237983cabe3cae5de8 locate-between-pages
+a9e48fa03f098a49cd298604a01db193 locate-element-selector
+09ab86ca40e5f6f73416ca96ae8f8385 locate-migrated-breakable
+a9e48fa03f098a49cd298604a01db193 locate-position
+bc65f42224e24339b6f8f46f69180f30 locate-position-trailing-tag
+88e7bbf5e5e43f4e3ff9c5e97c101897 locate-start-of-par

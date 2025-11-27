@@ -1,0 +1,7 @@
+e9f6592bca1e1ce681f8f37816465b1c text-lang
+00af64bac4ee7a72ebb8879eec27e86d text-lang-hyphenate
+f057a504ba93d58ad17383f2f2b2cf6c text-lang-region
+b818eb21f0b03463d61823b78eb1608b text-lang-script-shaping
+923e5a0987a67c2b840e0c1547694f25 text-lang-shaping
+e9f6592bca1e1ce681f8f37816465b1c text-lang-unknown-region
+e8f3801c5512f5465586c98e1a19134e text-language-fallback-english

@@ -1,0 +1,9 @@
+d033155a0cb86c13c317870d12940c93 loop-break-basic
+d033155a0cb86c13c317870d12940c93 loop-break-join-basic
+17f79b2da94e153d999fcb5483bba86c loop-break-join-in-first-arg
+d033155a0cb86c13c317870d12940c93 loop-break-join-in-last-arg
+84f4346c10ccfaec9fed74d1b43bf0b2 loop-break-join-in-nested-blocks
+045c4c55c62d3862df20198ea0f6f035 loop-break-join-in-set-rule-args
+aa1b2789f1025c319fe2ad6bbf033169 loop-break-join-set-and-show
+d033155a0cb86c13c317870d12940c93 loop-continue-basic
+d033155a0cb86c13c317870d12940c93 loop-continue-join

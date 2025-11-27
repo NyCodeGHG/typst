@@ -1,0 +1,10 @@
+d033155a0cb86c13c317870d12940c93 convergence-counter
+d033155a0cb86c13c317870d12940c93 convergence-measure
+e6d82a813367c11cd4b744c46e7db57d convergence-page
+7e555bb36580256a1063f5e5f22aa986 convergence-page-supplement
+190d01e6bab5170b1a53ff705cd34dde convergence-position
+5ba8b14fee52157c5449d5ee751832dd convergence-query
+a14e5a7df48034e52ee68a1b65cfc514 convergence-query-first-and-unique
+d033155a0cb86c13c317870d12940c93 convergence-state
+d033155a0cb86c13c317870d12940c93 convergence-state-converged-but-not-query
+d033155a0cb86c13c317870d12940c93 convergence-state-errored

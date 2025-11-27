@@ -1,0 +1,4 @@
+d033155a0cb86c13c317870d12940c93 recursion-named
+d033155a0cb86c13c317870d12940c93 recursion-named-returns-itself
+d033155a0cb86c13c317870d12940c93 recursion-shadowing
+d033155a0cb86c13c317870d12940c93 recursion-unnamed-does-not-return-itself

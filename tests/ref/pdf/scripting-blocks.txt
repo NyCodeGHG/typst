@@ -1,0 +1,8 @@
+8672a5461594b45b8948f9985930dd9f code-block-basic-syntax
+ad28c260361a671e1cd3165ccf79b456 code-block-empty
+6b91e02d5da291f9d33490cfd78a1120 code-block-join-expression-with-none
+cf3099f09c0be9f63d62bca06786e919 code-block-join-let-with-expression
+8fbd3f9f3f93eb2ad181a3bf4bf5de4e code-block-let
+fd58dd5a858fca005e3e8b9b72159f9f code-block-multiple-expressions-single-line
+12acee1cd1aa4d38b7b5cf182ab15a3b code-block-nested-scopes
+b3eed107c8d92bb5dbc01ca0a90ce270 code-block-single-expression

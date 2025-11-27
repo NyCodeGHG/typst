@@ -1,0 +1,15 @@
+cec66a14c6676692e744cc489ad32c45 curve-close-intersection
+b5972268b4a7f8f9860fdeb541e05dfb curve-close-smooth
+9bf066b579c52b59b98e78e9ffdbb75a curve-close-straight
+5c6e914c4a0b60f5fb4940e5af5e7be7 curve-cubic-inflection
+4213d05a0777b9866312b06c37175e44 curve-cubic-mirror
+bb3d5fc9d89a63f7591c2ea717b6f08f curve-fill-rule
+1f7d987d943298ee350ae768d1501a6b curve-line
+0a551da293de10fd8c0e31d1dc77168e curve-move-multiple-even-odd
+ab17d195408913e3854b8946d889c424 curve-move-multiple-non-zero
+11be1f05e268424f86cb0f23bb7f194e curve-move-single
+4a38a8ef48ef6fbe7dabdf4a1b02df38 curve-multiple-non-closed
+7159c11d206acb70b32a484d0ca065be curve-quad-mirror
+71eff5844fc425550cf052db1e3b0d1f curve-stroke-gradient
+9b651f15b847b31f0c43d0c481112eba curve-stroke-gradient-sharp
+b7fb609da9305df9a7930f33946804f4 issue-curve-in-sized-container

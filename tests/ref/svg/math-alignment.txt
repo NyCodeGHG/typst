@@ -1,0 +1,5 @@
+58e42cfa9c3c26bd4253c332d8fc1254 issue-3973-math-equation-align
+98f6f93f79921b1f0672ca347aeef9d1 math-align-implicit
+9d4621c13ff8f95d74a2cc4a6fab4b35 math-align-post-fix
+2fc5c98b17b8acad9b45bc45936b35ab math-align-toggle
+cc9c77b35b721452f99fc189d47e1b74 math-align-weird

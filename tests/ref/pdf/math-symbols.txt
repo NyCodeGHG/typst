@@ -1,0 +1,2 @@
+384a2b4c973c470fc9c8a8b1c73ec7e7 math-symbol-basic
+a8eb01417f6670fd1e93abe3f77b3af6 math-symbol-double

@@ -1,0 +1,9 @@
+7171a6e60394f316604eef5da325bb84 issue-1052-math-number-spacing
+8e1a79f7645c6955d56a6e03e866a34f math-spacing-basic
+ee0675f44c757bdf8417c9748142fc94 math-spacing-decorated
+db6ba642a47d21c6432130410269554d math-spacing-ignorant
+9f68575718b2f0af44b0b2abbeb6edcf math-spacing-kept-spaces
+7c9803cc5a07a8f533c9679014a6e616 math-spacing-predefined
+b0a721dd459309b2eb56792308770a96 math-spacing-script
+74c467674c34a9cf15a6af30d74edfa0 math-spacing-set-comprehension
+358173cc34995483863695b0ae9a3ae3 math-spacing-weak

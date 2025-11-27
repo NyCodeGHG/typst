@@ -1,0 +1,8 @@
+25aaaf6fb475e62f8ab60d56d8eef8fd issue-3700-deformed-stroke
+bda5e23cb9aa78a4aadfc7c19b47283c stroke-composition
+5693a97935fea4a05a7e7ee3e44b5812 stroke-constructor
+363c5af4533ecf471acc00e8dbceb004 stroke-fields-complex
+b66a630f15a30cce0fe61c6fcb2e63f3 stroke-fields-simple
+05ad531d9c76877f951de3fe14621da0 stroke-folding
+62bf28fe8f9334d946c3ddf3f0fa610b stroke-text
+3e57d72c0d53ad758506046c284d5eac stroke-zero-thickness

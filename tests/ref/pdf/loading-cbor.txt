@@ -1,0 +1,4 @@
+99b447eab5dc5500a8854a530c57d483 cbor-decode-deprecated
+804e9cd08a0f89f79a7240f4b104b2ca cbor-decode-integer
+83fec9e2fb9c7b910dd0cf5c4035428e cbor-encode-any
+c33ecdc90a5eca993e3ed961555110e1 cbor-encode-bytes

@@ -1,0 +1,11 @@
+85aca11945289b68f746bd989db1af27 closure-as-arg
+c1d5611368f5f60dc8562485345cce2c closure-capture-from-popped-stack-frame
+2ab357cfe0d33fa0cc6c8e1c90c94640 closure-capture-in-lvalue
+77efdd54180f5b0ed718dbfd68d17dcc closure-let-args
+4fbd37d1cc21af503838a11b18c40a26 closure-let-basic
+6510518c8150751d6c134894d6f174d1 closure-shadows-outer-var
+2dcd2ec58bc0889b7995513bc3365cf1 closure-shadows-outer-var-for-loop
+46dead3fe2e1897e38e926655e0b8c58 closure-shadows-outer-var-import
+48f7561ebd82cbf1b18b1a502051fb8b closure-without-captures
+f3235db90792c9e3a6a9fec9759f6d05 closure-without-params-non-atomic
+bcf82c74ed12a1e6587ae33ce0cee541 issue-non-atomic-closure

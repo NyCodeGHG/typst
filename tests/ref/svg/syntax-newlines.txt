@@ -1,0 +1,9 @@
+be633eadcad4a4cc48917897b425f275 newline-continuation-code
+d033155a0cb86c13c317870d12940c93 newline-continuation-if-else-comment
+8cf4d4578ccdf64b689ccd9c68cdae17 newline-continuation-markup
+d033155a0cb86c13c317870d12940c93 newline-continuation-method-blank
+d033155a0cb86c13c317870d12940c93 newline-continuation-method-block-comment-after
+d033155a0cb86c13c317870d12940c93 newline-continuation-method-block-comment-between
+d033155a0cb86c13c317870d12940c93 newline-continuation-method-comments-and-blanks
+d033155a0cb86c13c317870d12940c93 newline-continuation-method-line-comment-after
+d033155a0cb86c13c317870d12940c93 newline-continuation-method-line-comment-between

@@ -1,0 +1,10 @@
+7085be91923fa17bffd6f971af8e6475 space-collapsing
+f8f2a0731272ca1b6f227c70a6be3ec4 space-collapsing-comments
+412cb147665acbbc84434d08f5c1ac0c space-collapsing-linebreaks
+6d4413c7fd134f843a2b65979974e561 space-collapsing-stringy-linebreak
+70ff1e4c4521530119f159f12a680d46 space-collapsing-with-h
+b904e58481909cd76a781a458f6b8853 space-ideographic-kept
+62db2989ef8a8813b34190b3ea679b3b space-thin-kept
+4e92de59591b7897513489b14bb73f87 space-trailing-linebreak
+1972d1f87ed2bfe91649124b98feeb44 text-font-change-after-space
+7f0e648bcc3994dc2f8df38ea6e58270 text-font-just-a-space

@@ -1,0 +1,3 @@
+4f734113b52dcec122edf4501a66ca3e smallcaps
+720d9c4e1ffc882df270a90749574e63 smallcaps-all
+02e3f46ebcbd65d1f04df2cf7c8a9404 smallcaps-show-rule

@@ -1,0 +1,6 @@
+d033155a0cb86c13c317870d12940c93 issue-1029-parameter-destructuring
+d033155a0cb86c13c317870d12940c93 params-sink-at-start
+d033155a0cb86c13c317870d12940c93 params-sink-in-middle
+d033155a0cb86c13c317870d12940c93 params-sink-named
+d033155a0cb86c13c317870d12940c93 params-sink-unnamed
+d033155a0cb86c13c317870d12940c93 params-sink-unnamed-empty

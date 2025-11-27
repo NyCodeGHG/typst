@@ -1,0 +1,14 @@
+8f53285e4565e5128209f346bc7fceb0 color-cmyk-ops
+572df289ae3d5b3355b4f33e7ca432a6 color-components
+112f7a676f5808a1d41b7f6586849164 color-conversion
+739aadd01b2dc5011ec576d2a246ee93 color-luma
+75cb25baea4706e0732d2f136b48945e color-luma-ops
+a3c9f9984ab3e477cd9f8a1a1e74e664 color-opacify
+0411372953db915baf2fdd584757bb6b color-outside-srgb-gamut
+5e9073169dc2cf4f86951e7eea500c7a color-rotate-hue
+b77a1e96c7559389ee4cff200a5fe1cf color-saturation
+e0290bdddb0158b2cd2752eb8776141c color-space
+7b55e4a79f5bc0303965ac308125dc8e color-spaces
+19f69da56170e740bd23630097eb86b4 color-transparentize
+d6506d6d0baf1503b0ce84a813d233de issue-4361-transparency-leak
+d766bfa98745fd5d86cc663306126934 issue-color-mix-luma

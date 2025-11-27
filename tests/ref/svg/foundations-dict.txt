@@ -1,0 +1,17 @@
+d033155a0cb86c13c317870d12940c93 dict-at-default
+d033155a0cb86c13c317870d12940c93 dict-at-lvalue
+d033155a0cb86c13c317870d12940c93 dict-basic-methods
+c3e69395f87298a80051abd1df8d9239 dict-basic-syntax
+d033155a0cb86c13c317870d12940c93 dict-dynamic-duplicate-key
+d033155a0cb86c13c317870d12940c93 dict-fields
+d033155a0cb86c13c317870d12940c93 dict-filter
+d033155a0cb86c13c317870d12940c93 dict-from-module
+d033155a0cb86c13c317870d12940c93 dict-insert
+d033155a0cb86c13c317870d12940c93 dict-insert-order
+d033155a0cb86c13c317870d12940c93 dict-map
+d033155a0cb86c13c317870d12940c93 dict-remove-order
+d033155a0cb86c13c317870d12940c93 dict-remove-with-default
+d033155a0cb86c13c317870d12940c93 issue-3154-dict-at-missing-default
+d033155a0cb86c13c317870d12940c93 issue-3154-dict-syntax-missing-mutable
+8cf5cda378d740db8559fbebb62d91c6 issue-3232-dict-empty
+d033155a0cb86c13c317870d12940c93 spread-into-dict

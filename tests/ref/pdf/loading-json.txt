@@ -1,0 +1,5 @@
+fddd6c6bdbca20d5b02ec9b564466e7d issue-3363-json-large-number
+7ab64359bbc8bfbb239d62f89aea8e21 json
+99449bc458929250ecfebaefd8b5c6d5 json-decode-deprecated
+8f51604bf18ef805b10a6326e544f478 json-decode-number
+bfefe11a5b0c12d1eaaaa9e37d94029f json-encode-any

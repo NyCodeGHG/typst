@@ -1,0 +1,4 @@
+730a0ef20bac2fd977e8ae5ae2289a32 version-constructor
+1277ac1ebc9864209bfda9dc0badd32c version-equality
+83aa991350baa6de18a5f9ecd1e09bdf version-fields
+c960fb65511a79f313faef960e69ac7c version-type

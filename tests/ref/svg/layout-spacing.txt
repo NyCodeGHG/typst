@@ -1,0 +1,9 @@
+bf7294b3ca1fc11a369a53fbbc3f8e0a issue-3624-spacing-behaviour
+4be60086cc3de7d1bcec9c75fa938afd issue-4087
+d534837f14771c6a446b03127a8ff7dd issue-5244-consecutive-weak-space
+b9785af117dc4dbfb2ce23e02e81b8e4 issue-5244-consecutive-weak-space-heading
+da0e5b0c25b45ed40f7297ba5051cf77 issue-5253-consecutive-weak-space-math
+6829bdbdfd1e3fc38f6788f9a19e9820 spacing-h-and-v
+8bb48c631043524ed407e862ddb26e39 spacing-rtl
+045c4c55c62d3862df20198ea0f6f035 trim-weak-space-line-beginning
+2f665b28cbfcae38341f84c720a0806e trim-weak-space-line-end

@@ -1,0 +1,9 @@
+ec7b6df6880869edde32f176b3b40b60 issue-3650-italic-equation
+63c67af9a0972fc360530c610e22183d math-style
+51a31428a4486041d39d2bd6573cae16 math-style-dotless
+83d719034fab29d46387c0d315f715de math-style-exceptions
+c351d76930ba7f0d2f6723ad6449603d math-style-fallback
+abcb987e8d350c09baf4438f97ed62b1 math-style-greek-exceptions
+3cfa6d72efb82e07c41de21649e2f40a math-style-hebrew-exceptions
+6ff3657877508700ec33de1f16f609f3 math-style-italic-default
+bf355b25494b23321aac81e22d211dfb math-style-script

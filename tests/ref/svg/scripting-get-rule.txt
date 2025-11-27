@@ -1,0 +1,5 @@
+d033155a0cb86c13c317870d12940c93 get-rule-basic
+d033155a0cb86c13c317870d12940c93 get-rule-figure-caption-collision
+d033155a0cb86c13c317870d12940c93 get-rule-folding
+d033155a0cb86c13c317870d12940c93 get-rule-in-array-callback
+d033155a0cb86c13c317870d12940c93 get-rule-in-function

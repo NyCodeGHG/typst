@@ -1,0 +1,6 @@
+5eb6d86c6447f801efbe0d0b3ebcc3c5 shorthand-dashes
+59b26f68a9b0bcc6675275bffc5aa9d5 shorthand-ellipsis
+1732bfcabc416e6b21934249b8e58126 shorthand-minus
+0c22f01ad5f40e832a569f7298bafe1f shorthand-nbsp-and-shy-hyphen
+0c6874870741eb03d193ec2a97914c72 shorthand-nbsp-width
+1ad96e2a87fac9f4811055ad33ec4f46 shorthands-math

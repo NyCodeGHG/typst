@@ -1,0 +1,13 @@
+be5e851b1c33bb09d5023861b2aacae1 issue-1050-terms-indent
+a90ffa17c38ba49006849b69534c01b3 issue-2530-term-item-panic
+d58cf895cf5a9b9ebf4a4c49ae9ffd54 issue-5503-terms-in-align
+467920685a3bfca7756c7abd7887a69f issue-5719-terms-nested
+6b393df8f97c688c82a27305e3259ffb terms-array-deprecated
+e1599c82a5818dbc5d79442f9dd46ab8 terms-built-in-loop
+0d90ce0c918933891d556bc96d6f1e7f terms-constructor
+36ad08ccce4da9e96bef3ba3f4097d5d terms-grid
+f8a2645f1a207bfe677c3d8b571cce6e terms-multiline
+6b54c5c4ac2645deecee76b974f045fe terms-par
+8e99fa5e40168428d31005d4bb039611 terms-rtl
+05f82584dccef1db66b2cb98d614ddb0 terms-style-change-interrupted
+b8fc57918e8682d8dda6955d462c5a97 terms-syntax-edge-cases

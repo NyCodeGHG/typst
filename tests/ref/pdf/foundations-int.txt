@@ -1,0 +1,8 @@
+ee3595cd0d2617aaec7a91a556bf3199 int-base-alternative
+6883d8b9d15a92ebe6e258893190dd32 int-constructor
+b7344bd617891d6f9e27a3e272011f8f int-display
+ab8b9bb7efa820ae59b0dc030b7f6c4c int-from-and-to-bytes
+7b83b384d4e11039fc7e63f8617c71ba int-parse-large-literals
+7d505fcbda68c3d259002ac92f202f6a int-repr
+402bbcf4d89538b5ccef919c8cbabbaa int-signum
+e6b5360b049a125e1e5e83b0ab706a3c issue-int-constructor

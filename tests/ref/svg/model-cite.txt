@@ -1,0 +1,15 @@
+d033155a0cb86c13c317870d12940c93 cite-chicago-fullnotes-set-rule-warning
+2cdf5181b5329245bbc0c78682881421 cite-chicago-fullnotes-warning
+cacb2c6a170096bac5c05deee22ff67a cite-footnote
+c13926e99f26c6d048657dfc128f977a cite-form
+34324dfe476331d0e00b791b9aec268d cite-group
+9541c7813977a17fa4f3a3cc04460186 cite-grouping-and-ordering
+dfd52c6e8fb335b5faebfe53211b545a cite-supplements-and-ibid
+66b36e44921fe8a0e63957eb600bd4a0 issue-1597-cite-footnote
+ced1813f9f47fe89d2027d362d06aad3 issue-2531-cite-show-set
+40c4576296081bcf1ebafb08bf9062b0 issue-3481-cite-location
+9b5fbac8377b9faaec9cf810c150e76b issue-3699-cite-twice-et-al
+955e158a6266cc2ac666044728f28f8f issue-5503-cite-group-interrupted-by-par-align
+44cfdee4f87e4e556955b7ad42103ddb issue-5503-cite-in-align
+83e5d238bb2f3474a80f7ce983c8b5f6 issue-5775-cite-order-rtl
+57242f0284cca56921e52444407806b9 issue-785-cite-locate

@@ -1,0 +1,13 @@
+151f466547a6a7a970516966bbe0980b issue-5262-text-negative-size
+b3c418ea2e98c2ec8971b9e02b888fb9 issue-5499-text-fill-in-clip-block
+8055712bf4178369ba38b8326a8fefc0 issue-5940-text-negative-size-panic
+33665c62439436a631c057028f332be4 text-call-body
+bb0e60105ec89eb1d00709c0e3b1ff60 text-colr-svg-glyphs-different-size
+77ba668dee65b78483e739b6cae70e58 text-font-covers-chinese
+7da1f32c12a623c36b1284d039e74d0f text-font-covers-numbers
+d033155a0cb86c13c317870d12940c93 text-font-covers-reflection
+8d40c55bfe1cb62bc6092dc80d947a79 text-font-covers-repeat
+d465cdc3053b997484c13f767bdde3db text-font-covers-riffle
+3155db76139ac237ae307fa9fa5324c9 text-font-properties
+d033155a0cb86c13c317870d12940c93 text-font-types
+9ff40456d7e28cd171e2fac58ff76992 text-unknown-font-family-warning

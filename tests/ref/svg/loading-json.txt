@@ -1,0 +1,5 @@
+3ba2999beda344ed7e4cc9827edc79da issue-3363-json-large-number
+d033155a0cb86c13c317870d12940c93 json
+d033155a0cb86c13c317870d12940c93 json-decode-deprecated
+d033155a0cb86c13c317870d12940c93 json-decode-number
+d033155a0cb86c13c317870d12940c93 json-encode-any

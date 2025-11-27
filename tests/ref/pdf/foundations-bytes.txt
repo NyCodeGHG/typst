@@ -1,0 +1,6 @@
+505598e94d5bf6988981c4d1847aab6d bytes-addition
+78aa999781e7e8df3400777d092db93e bytes-array-conversion
+f05f8e3059e6e49e15a759dbf124c62d bytes-basic
+77d395adeea5127fc2b28112ec9590ad bytes-joining
+8a25af495f38d26193671677c996650c bytes-slice
+fd9805141f9b05f8c62a71b3b4dd3e17 bytes-string-conversion

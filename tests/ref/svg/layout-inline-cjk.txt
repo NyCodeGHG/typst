@@ -1,0 +1,9 @@
+81a6f45cd97b3f77cd4f68c77ad2a785 cjk-punctuation-adjustment-1
+5c1b5bd26074292437c2ec2aaff7dd7a cjk-punctuation-adjustment-2
+9059b83ac26ad25c67bb4e1fba1cc1f6 cjk-punctuation-adjustment-3
+14f83336a95e1d209b4096fd9dd73ac2 issue-2538-cjk-latin-spacing-before-linebreak
+4d1e721b2ccec255f5b2254c7181d227 issue-2650-cjk-latin-spacing-meta
+db037d2196133719f4689cb00175c613 issue-6539-cjk-latin-spacing-at-manual-linebreak
+d06f06ffc4fd9a456374eadb9a39119f issue-7113-cjk-latin-spacing-shift
+9433823644e61c9adbae6f9f79b6363e text-chinese-basic
+eb9ea231670ab40718240c106971dbab text-cjk-latin-spacing

@@ -1,0 +1,4 @@
+5f7a967ff6f5f0f7689d3cd2a9b22958 toml
+a1f55072a19ce5c1b22479b4557e4659 toml-decode-deprecated
+5fe69b14bf533fb9e45423806d2ef7e4 toml-decode-integer
+aa618df77dd1fc55695d8639e80eda34 toml-encode-any

@@ -1,0 +1,11 @@
+f19331d5239f1b76e2cd76004f96bc46 align-center-in-flow
+18df0da69c44cb1dc0c804efd7392d9a align-in-stack
+00d35d6a5974dc9711af392b0d6c93a9 align-right
+0db9618f0e1152b6e6ddcb8b4ac33879 align-start-and-end
+d033155a0cb86c13c317870d12940c93 alignment-axis
+d033155a0cb86c13c317870d12940c93 alignment-fields-x
+d033155a0cb86c13c317870d12940c93 alignment-fields-y
+d033155a0cb86c13c317870d12940c93 alignment-inv
+d033155a0cb86c13c317870d12940c93 alignment-type
+8f151460e71fdbbaeea9b2a0d656dcc8 issue-1398-line-align
+8b8d24fc88f2e25613c9b2d00401b5c1 issue-2213-align-fr

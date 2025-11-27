@@ -1,0 +1,17 @@
+413814bf3c91f4520254abd28d3822cc dict-at-default
+8f89b15a3f379182ae206a2f81fb80cd dict-at-lvalue
+2eaaeee90792f6512b1f75dd377ff7d3 dict-basic-methods
+6906ed884ec1f1b257598b42ab56f31c dict-basic-syntax
+3172064306fa4858bcf393cb10bd9587 dict-dynamic-duplicate-key
+ab9c7c1f546ca0b231a2b216ca97916a dict-fields
+20af3f0eaefb4d0834860aa58560b383 dict-filter
+c70a3c24da83a984a17968300f3f986d dict-from-module
+32c09b543a02c3061a79b12a81614a14 dict-insert
+ce2dd65100915063e79e6dc851660a24 dict-insert-order
+6835f901deea3b59285983ce75e85aea dict-map
+f6673e627f4eeb71614663841038651c dict-remove-order
+482aebec9016e68e6fe81b5bf16475e4 dict-remove-with-default
+4aea0f1fa61be1749b0695b9456f9aa6 issue-3154-dict-at-missing-default
+ff87d6188b49bc29f6362a231021da44 issue-3154-dict-syntax-missing-mutable
+69331c17872534ee869a6ab973de2ccd issue-3232-dict-empty
+8e9c58d17688d630e81c82701cfcf09c spread-into-dict

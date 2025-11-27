@@ -1,0 +1,10 @@
+009704c5144aabdcdef4c7c36718625f issue-7249-multiple-lookup-tables
+9c1fcdf3e61f34952ae9c6cfbae3118d long-scripts
+923b70d8d198d911fe2277d208ce4d4b script-metrics-bundled-fonts
+02955becd35c05a3d6551a1aa12e5996 sub-super
+d7930ffe35068f6f748c923ccb148bc1 sub-super-italic-compensation
+6e6bbb736ed472dd1f039147df8c1acd sub-super-non-typographic
+6984f58f96a3f2a0ce8644482ec82d74 sub-super-typographic
+d033155a0cb86c13c317870d12940c93 super-1em
+e97e45cadc57bdab59735fee356f36b9 super-highlight
+01e3930ab0091545000bc9d418d67bdc super-underline

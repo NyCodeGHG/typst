@@ -1,0 +1,9 @@
+02db8576c78bf94b332472be52f90006 duration-add-and-subtract
+053a4621ec8b0e06606f92b66592f984 duration-add-and-subtract-dates
+ff9bb76e82b75771724f0774012afdc3 duration-add-and-subtract-datetimes
+72933772bf97480fc605a055eef272d8 duration-add-and-subtract-times
+fbfa2a373af9d80f512a3c5d812b70d6 duration-compare
+c01a4d44873c0bd3a8ac46afa47455da duration-divide
+c4949bd078b15355a70e80eacf1f9e85 duration-from-date-subtraction
+0b02d6d7319af8e85fe23e84ad734c13 duration-multiply-with-number
+8fa7af1ecb435c75d0800b3755767ec6 duration-negate

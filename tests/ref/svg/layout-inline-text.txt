@@ -1,0 +1,14 @@
+039576e283c1c34cf6a6ea7c6ba15f39 text-alternates-and-stylistic-sets
+3e497c0c15e09d109ab06970b8caf5d6 text-alternates-int
+32f465ea3418f1d707b76c46e8bee224 text-features
+24a186a56438325cd306b7758a8ee1c6 text-kerning
+b97438cf58392ab869fdaaa514f56f92 text-ligatures
+4bd59c6ecded819c8a960ca417866be9 text-number-type
+7c8a4af9149032b505bd9bd1d9fdf5fa text-number-width
+e4c17d9594e94dc7ca163c1ab6152404 text-slashed-zero-and-fractions
+8b06c35a8867d4b2694249a928976196 text-spacing
+2edcf8d197e9828bafcfdcedbbc1a716 text-spacing-relative
+c840b7d15ae1b59e20b03db34175f80d text-tracking-arabic
+ab9c6c38f07610cc16907b03ee0e2c68 text-tracking-changed-temporarily
+d642abdd3b636cd30a0578c4c927c548 text-tracking-mark-placement
+76ed3cdec76664bd25298591a6646b68 text-tracking-negative

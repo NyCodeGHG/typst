@@ -1,0 +1,12 @@
+9e18c711ad55e0cbfe0ecc3141c6a307 return-discard-content
+359f1fe7696b54175fbe15bf2c505857 return-discard-content-nested
+2fff2d043fceaac388a25ff5af07635f return-discard-loop
+9abb82850516c1c42f1a9d364705ee85 return-discard-markup
+653c4b86d726da2d2ece8f65997de84f return-discard-not-content
+5e0a3f6f60cef3aff4662db86f39b38d return-discard-state
+3ebbd96cd0d1f50ecd41e1f8be1fc635 return-in-content-block
+505cf19e2cad532d2d88737fa237bda0 return-in-first-arg
+a262d4032236362d75dc2af9d137d59f return-in-nested-content-block
+1f2277da5793e1cbb765f3877432e5b6 return-join
+53f1e2b299d243ae5316ae6d86351776 return-no-discard
+3cec5d9a2613dde91485c93bd769874a return-with-value

@@ -1,0 +1,6 @@
+d033155a0cb86c13c317870d12940c93 decimal-constructor
+d033155a0cb86c13c317870d12940c93 decimal-constructor-float-literal
+37f4b82b35e9770fd6e97d59ceddb6ce decimal-display
+155b5c95eae03e8ab477f852a24f988b decimal-display-round
+d033155a0cb86c13c317870d12940c93 decimal-repr
+d033155a0cb86c13c317870d12940c93 decimal-scale-is-observable

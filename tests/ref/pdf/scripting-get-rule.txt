@@ -1,0 +1,5 @@
+4e524ade40baa903104b07b53b03da4e get-rule-basic
+0fd65d56928421557d7b13389011e589 get-rule-figure-caption-collision
+b55f235807bfbf0c0018a7e09ddace02 get-rule-folding
+9439f6985aaf60c6463518a49d383acd get-rule-in-array-callback
+557cd9ae0312d3599a21a01edb163662 get-rule-in-function

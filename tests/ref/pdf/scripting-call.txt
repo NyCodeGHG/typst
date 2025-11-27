@@ -1,0 +1,15 @@
+b3b73070f7f23e40bffd8684776c83d8 call-aliased-function
+732b8cb09651e74c0dce033adacc2044 call-args-lone-underscore
+be47044ef0f6860b41fbb5eeb82257c7 call-args-spread-array-and-dict
+11fd0ada48dd71693484b22d5a77207d call-args-spread-forward
+5420981ce6dacd9d51c74d8a6fac8b42 call-args-spread-none
+57243bc7b0079c84893c8d78e0cfe4af call-args-spread-override
+cb7d91a4f4e3d73bbeb617df65c2f093 call-args-spread-type-repr
+69d4c1cfc4fffc4e95b4c3c21cb280ae call-args-trailing-comma
+fe87cb5dcc66b9644ff089675815468f call-basic
+d69cd924787e140c07847517893eb03b call-complex-callee-expression
+9c971c107a45b6aaa511b80aa3b24aa2 issue-3144-unexpected-arrow
+e205fc4789e6339ae8dc17cca7f3e2ea issue-3502-space-and-comments-around-destructuring-colon
+19b42dec93a2c6cf0f274666e6990d25 issue-3502-space-around-dict-colon
+b7fb94462827d3c9fb8b0530021bee0a issue-3502-space-around-param-colon
+40a0c2e4d119d9f2515575c488dba6d7 issue-886-args-sink

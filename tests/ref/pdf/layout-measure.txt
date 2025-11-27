@@ -1,0 +1,7 @@
+9754ce092db4c241174258fe17211146 issue-5180-measure-inline-math-bounds
+9a8753acd25e41fa531bcace6ddaf42e measure
+c4ca2a90c7bb91cbacb46e1992a85b50 measure-citation-deeply-nested
+e68948494a551019df89456db7586fb8 measure-citation-in-flow
+f620bf7e4333dd8a0f72f9f0625a9858 measure-counter-multiple-times
+9cfe6a06921b318f704ac6620110b52e measure-counter-width
+e7e152ad21fb81ea1bd28a4e2ed8b129 measure-given-area

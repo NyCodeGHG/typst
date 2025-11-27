@@ -1,0 +1,1 @@
+961189f57661b20c747504efc97c08cb issue-1216-clamp-panic

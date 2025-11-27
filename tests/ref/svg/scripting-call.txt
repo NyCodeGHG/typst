@@ -1,0 +1,15 @@
+d033155a0cb86c13c317870d12940c93 call-aliased-function
+d033155a0cb86c13c317870d12940c93 call-args-lone-underscore
+d033155a0cb86c13c317870d12940c93 call-args-spread-array-and-dict
+d033155a0cb86c13c317870d12940c93 call-args-spread-forward
+d033155a0cb86c13c317870d12940c93 call-args-spread-none
+d033155a0cb86c13c317870d12940c93 call-args-spread-override
+d033155a0cb86c13c317870d12940c93 call-args-spread-type-repr
+d033155a0cb86c13c317870d12940c93 call-args-trailing-comma
+67dc301799b969a721ff88c92bbfb57b call-basic
+d033155a0cb86c13c317870d12940c93 call-complex-callee-expression
+d033155a0cb86c13c317870d12940c93 issue-3144-unexpected-arrow
+d033155a0cb86c13c317870d12940c93 issue-3502-space-and-comments-around-destructuring-colon
+d033155a0cb86c13c317870d12940c93 issue-3502-space-around-dict-colon
+d033155a0cb86c13c317870d12940c93 issue-3502-space-around-param-colon
+3689a74bf42031a1cd604360768b76f4 issue-886-args-sink

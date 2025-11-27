@@ -1,0 +1,11 @@
+f98d13038ef5f3f31b0c051421756ece issue-5536-quote-inline-quotes-false
+6c895a7581f17b389fd6846850267176 quote-block-spacing
+4905085ac6d7e652573d338ac340b4f5 quote-cite-format-author-date
+bdc4cdeec3e440eeff7c6790c6ec0d56 quote-cite-format-label-or-numeric
+c2732d3f2782b34d479c0439262f8ac0 quote-cite-format-note
+9fff28b31182f2262c86ef28564b08f2 quote-dir-align
+adbfa8bc259f248d17e026cf575451ea quote-dir-author-pos
+fb19c18bd4176d998a1652097ea7bcb9 quote-inline
+06c2c0fa9d571ded358d98a691d8080c quote-nesting
+d8f52b599cbe10d2f5cc9b89d7b7452e quote-nesting-custom
+d84111a6764f4dd47cec2e21b71eec3a quote-par

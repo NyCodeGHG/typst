@@ -1,0 +1,7 @@
+4e6121cd624835d40985e57dc3c7a737 issue-5930-symbol-label
+fb7aa86cce688da544a008d25608376d presentation-selectors
+a26f39dd701129c79fd34ec7bf060866 symbol
+24df57e69e4dc2581f072e6e8814263d symbol-constructor
+03191732d23872636dc6fac6c3b0e59c symbol-modifier-deprecated
+402a963779dea7d1ce6880484eacac9e symbol-repr
+d792e60a52e29cecd1edd853827e953f symbol-sect-deprecated

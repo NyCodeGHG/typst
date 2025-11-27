@@ -1,0 +1,4 @@
+d033155a0cb86c13c317870d12940c93 cbor-decode-deprecated
+d033155a0cb86c13c317870d12940c93 cbor-decode-integer
+d033155a0cb86c13c317870d12940c93 cbor-encode-any
+d033155a0cb86c13c317870d12940c93 cbor-encode-bytes

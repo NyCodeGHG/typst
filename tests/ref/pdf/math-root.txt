@@ -1,0 +1,8 @@
+3e9fd5b0777326fa0ecbba00bd405c95 math-root-basic
+9476173090cb8572bb95ffce6f8f78cd math-root-frame-size-index
+3705cef4a7fc4f2dd80aa907dd948092 math-root-large-body
+299ba9aa843677158d66954298bfbea9 math-root-large-index
+de93815238539e5e4304b60b91d63b89 math-root-precomposed
+b5d046c065a67734f69d144767c0c385 math-root-radical-attachment
+6e5ab8b87d877edf865d82fb6dd281af math-root-syntax
+2bc62d48b85f0fe95207171d4b97109c math-root-syntax-prec

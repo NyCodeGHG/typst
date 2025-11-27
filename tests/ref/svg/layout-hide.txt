@@ -1,0 +1,9 @@
+fc1c929840fad248823fea10acc5b6f8 hide-image
+5b1d6d4ebe0ea36492615cddbc56fc46 hide-line
+2cb6dc8eb05fdaaa7c22591a04ad00fd hide-list
+a34ab267286c1edd0e9c1ed2f1ebbe36 hide-polygon
+4259d3bc9158ef1d3e2b0437324e7fd9 hide-rect
+1a4f4682c694a8ea6234fba794ce0f5c hide-table
+217e2a3c030e416f3b5d9fa328c60334 hide-text
+fe101221f21489cf7e437386b9a4fc3e issue-622-hide-meta-cite
+bb127c671c3abf6ca5ad715bc171e171 issue-622-hide-meta-outline

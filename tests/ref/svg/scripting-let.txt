@@ -1,0 +1,4 @@
+6e8ab409346e09ae98c07d427c3fe17c let-basic
+d033155a0cb86c13c317870d12940c93 let-ident-parenthesized
+51d49fa764d8137d15e5d23aa7c62c6b let-termination
+d033155a0cb86c13c317870d12940c93 let-valid-idents

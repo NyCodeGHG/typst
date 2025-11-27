@@ -1,0 +1,14 @@
+aae3d1e04c9cf9e354f4895a6a3b3e9b math-font-covers
+5f01140477de1ecd3158a1bf7bea59b7 math-font-fallback
+67c1584cf5bf99f0affe40f69d84e0fb math-font-fallback-class
+6c029a955275bb06c98d0d7c33990b07 math-font-features
+7648ecfdfa372a8d9deb01f57aa1d4c1 math-font-features-switch
+6719e1956b1599f5c5fc9f7ea6ff1610 math-font-warning
+716fc5c7b973604102b895661f34ba13 math-optical-size-frac-script-script
+17ead059f44b45cb28c49362990e93f4 math-optical-size-nested-scripts
+a2c568c41f668181e088bfd4ddcdb34c math-optical-size-prime-large-operator
+4b79230b36080177c248ddb164343515 math-optical-size-primes
+fd1d3c1559dd2681faf792c1e40ffa97 math-par
+d6e9f44cd80a6631dad7f913b795cc13 math-text-color
+b9a4d2fbd7041c8f6c57f97743fd0e8a math-text-grapheme-cluster-fallback
+cbebca0bd171c592ca743406cc86b6e1 math-text-single-grapheme-cluster
