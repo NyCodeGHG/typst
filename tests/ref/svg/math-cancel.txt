@@ -1,7 +1,7 @@
 1b07935927aeb435538328631be8409b math-cancel-angle-absolute
-e606e616c4e3d9ef00736b5a4b13f60e math-cancel-angle-func
+019b21f01270b9c85be3500f58a6935b math-cancel-angle-func
 7068eb03a729387bdec1ebadf0eed479 math-cancel-cross
 000ddd66f02d8ac13a227592d2df482b math-cancel-customized
-473a8d592678016a8a79635d4c1ef3a0 math-cancel-display
+b75d6768ef43b58665a2b0feca931437 math-cancel-display
 537ce518e7b1b315498d9206fcae2bd4 math-cancel-inline
-2e700682da6e6ba21e152ad79d71901b math-cancel-inverted
+9162e522620d4ff258946fb94c96ee87 math-cancel-inverted

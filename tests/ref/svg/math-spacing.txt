@@ -1,6 +1,6 @@
 0eefd684455856834bf17d715aa8b790 issue-1052-math-number-spacing
 c8664a8be13c71e95690b9c8fbd7c3c6 math-spacing-basic
-599d45cac8f2881457e21a5996990419 math-spacing-decorated
+546fe728242acb5789bcc31bebccbab8 math-spacing-decorated
 74a46d03867a8ab6194bb48348858298 math-spacing-ignorant
 974fbe11ec7c7bd77b89349aca02a5ed math-spacing-kept-spaces
 8756993250d5ac53fd5fe1d3e462e8dd math-spacing-predefined
